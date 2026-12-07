@@ -47,7 +47,6 @@ Für das Projekt haben wurde ein Arduino Uno verwendet. Dieser bot aufgrund sein
 <h4> <a id="Programm"> &#10122; &nbsp Verwendete Programme</a> </h4>
 <li>Arduino IDE</li>
 Durch das Wählen des Arduinos als Mikrocontroller und unser Vorwissen aus der 9. Klasse war Arduino IDE als Programm gesetzt. Dort wurde der Code geschrieben und auf den Arduino gespielt, weshalb es den Hauptteil unseres Projektes beinhaltet.
-
 <li>GitHub</li>
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
