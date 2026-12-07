@@ -51,13 +51,21 @@ Für das Projekt haben wurde ein Arduino Uno verwendet. Dieser bot aufgrund sein
 Durch das Wählen des Arduinos als Mikrocontroller und unser Vorwissen aus der 9. Klasse war Arduino IDE als Programm gesetzt. Dort wurde der Code geschrieben und auf den Arduino gespielt, weshalb es den Hauptteil unseres Projektes beinhaltet.
 <li>GitHub</li>
 <h4> <a id="Programmierung"> &#10122; &nbsp Die Programmierung</a> </h4>
-Zuerst wurde das Proof of Concept für das Steuern von Servos mit einem Joystick programmiert. Dies konnte noch mit dem Vorwissen und ohne das Servosteckboard gelöst werden.
+Zuerst wurde das Proof of Concept für das Steuern von Servos mit einem Joystick programmiert. Dies konnte noch mit dem Vorwissen und ohne das Servosteckboard gelöst werden. Hierfür wird eine Map Funktion benutzt, um die Werte des Joystick in die Werte für den Servo umzuwandeln.
 
 <details> 
-	<summary> 1. Proof of Concept</summary>
-	
+	<summary> 1. Proof of Concept</summary>	
 <img width="951" height="662" alt="image" src="https://github.com/user-attachments/assets/69ddf18d-9de7-4c1a-a346-c0b968a4eec1" />
-
 </details>
+
+Durch das Anschließen des Servosteckboards musste der Code nochmal grundlegend geändert werden, da die Steuerung mit dem Servosteckboard anders funktioniert. Dabei werden Grundbefehle, wie write(); und die benötigten Eingabewerte verändert.
+
+myservo.write(pos); -> servoboard.setPWM(Pin,0,PWMWert);
+
+Im void setup muss die PWMfrequenz des Servosteckboards angegeben werde. Diese wurde auf 50Hz gesetzt. Am Anfang von void loop werden erstmal alle Joystick Werte in PWM-Werte im Bewegungsradius der Servos umgewandelt. Anschließend wird mithilfe von ifelse-Schleifen überprüft, welcher Joystick den Wert ausgibt und ob es sich hierbei um ein herunterdrücken oder ein hochdrücken handelt. Der Joystick gibt einen Wert von 0 bis 1023 aus, was bedeutet, dass 512 der Normalzustand ist und alles über 512 eine Bewegung nach oben bedeutet und alles unter 512 eine Bewegung nach unten bedeutet. Da die Joysticks oftmals sehr empfindlich sind wurde ein Puffer eingebaut der dafür sorgt, dass die Servos bewegt werden, wenn der Joystick stärker bewegt wird. Damit sich die Servos immer nur bewegen, wenn ein Joystick gedrückt wird und er noch im erlaubten Bewegungsradius ist, wurde eine Variable für die Position jedes Servos und eine constrain Funktion in jede Schleife für einen Servo eingefügt. Ist ein Servo an seinem Maximum und es wird versucht ihn noch weiter zu drehen, wird zuerst die aktuelle Position + die Bewegungsänderung gerechnet allerdings direkt danach wieder von der constrain Funktion in die Grenzen des erlaubten Bewegungsraums gesetzt. Wird dieser Positionswert nun in einen setPWM-Befehl eingefügt, bewegt sich der Servo nicht, da sich sein Wert nicht verändert hat. Mit diesem Code kann nun ein von der Schule zur Verfügung gestellter Roboterarm mit Joysticks gesteuert werden. Um zu verhindern, dass die fixierten Servos sich im Roboterarm zu weitdrehen und sich so selbst zerstören, wurden die maximalen Werte für den Bewegungsradius für alle 4 Servos gemessen. 
+
+Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber noch mehr Einschränkungen, damit der Roboterarm sich bei späteren eventuellen selbst gesteuerten Bewegungen nicht selbst zerstört. Fährt man den Roboterarm zum Beispiel voll aus, blockiert der Arm sich beim zurückfahren am Ende. Er kann dort nur weiter zurück, wenn er weit genug runtergefahren ist. Das gleiche gilt
+
+
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
