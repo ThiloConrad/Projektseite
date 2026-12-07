@@ -18,7 +18,7 @@
 
 <ul>
 	<li> <a href="#Arduino"> Der Arduino - Grundlage des Physical Computing Projekts </a> </li>
-	<li> <a href="#Programme"> Verwendete Programme </a> </li>
+	<li> <a href="#Programm"> Verwendetes Programm </a> </li>
 	<li> <a href="#Lernprozess"> Erlenen der benötigten Fähigkeiten </a> </li>
 </ul>
 
@@ -40,6 +40,7 @@
 </ul>
 
 <hr>
-
+# Programm
+Für die Umsetzung unser Idee 
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
