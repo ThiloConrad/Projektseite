@@ -50,5 +50,14 @@ Für das Projekt haben wurde ein Arduino Uno verwendet. Dieser bot aufgrund sein
 <li>Arduino IDE</li>
 Durch das Wählen des Arduinos als Mikrocontroller und unser Vorwissen aus der 9. Klasse war Arduino IDE als Programm gesetzt. Dort wurde der Code geschrieben und auf den Arduino gespielt, weshalb es den Hauptteil unseres Projektes beinhaltet.
 <li>GitHub</li>
+<h4> <a id="Programmierung"> &#10122; &nbsp Die Programmierung</a> </h4>
+Zuerst wurde das Proof of Concept für das Steuern von Servos mit einem Joystick programmiert. Dies konnte noch mit dem Vorwissen und ohne das Servosteckboard gelöst werden.
+
+<details> 
+	<summary> 1. Proof of Concept</summary>
+	
+<img width="951" height="662" alt="image" src="https://github.com/user-attachments/assets/69ddf18d-9de7-4c1a-a346-c0b968a4eec1" />
+
+</details>
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
