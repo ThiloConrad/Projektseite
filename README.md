@@ -17,7 +17,6 @@
 <b>1. Grundlagen</b>	
 
 <ul>
-	<li> <a href="#Team"> Das Team </a> </li>
 	<li> <a href="#Arduino"> Der Arduino - Grundlage des Physical Computing Projekts </a> </li>
 	<li> <a href="#Programme"> Verwendete Programme </a> </li>
 	<li> <a href="#Lernprozess"> Erlenen der benötigten Fähigkeiten </a> </li>
