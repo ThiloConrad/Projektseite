@@ -18,7 +18,7 @@
 
 <ul>
 	<li> <a href="#Arduino"> Arduino & Servosteckboard PCA9685 </a> </li>
-	<li> <a href="#Programm"> Verwendetes Programm </a> </li>
+	<li> <a href="#Programm"> Verwendete Programme </a> </li>
 	<li> <a href="#Lernprozess"> Erlenen der benötigten Fähigkeiten </a> </li>
 </ul>
 
@@ -44,5 +44,7 @@
 
 Für das Projekt haben wurde ein Arduino Uno verwendet. Dieser bot aufgrund seiner Variabilität und den bereits in der 9. Klasse erworbenen Kenntnissen im Informatikunterricht die beste Grundlage für einen schnellen Start in das Projekt. Dieser stößt allerdings beim Betreiben von Servos schnell and seine Grenzen, weshalb ein Servosteckboard PCA9685 angeschlossen werden musste, um alle Servos gleichzeitig zu betreiben, ohne eine Überlastung des Arduinos zu riskieren. Das Servosteckboard benötigt allerdings eine andere Programmierung, die über die Adafruit_PWMServoDriver Bibliothek definiert wird. Die Verbindung von Servosteckboard und Arduino wird über die Wire Bibliothek geregelt.
 
-
+<h4> <a id="Programm"> &#10122; &nbsp Verwendete Programme</a> </h4>
+<li>Arduino IDE</li>
+Durch das Wählen des Arduinos als Mikrocontroller und unser Vorwissen aus der 9. Klasse war Arduino IDE als Programm gesetzt. Dort wurde der Code geschrieben und auf den Arduino gespielt, weshalb es den Hauptteil unseres Projektes beinhaltet.
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
