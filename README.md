@@ -64,7 +64,17 @@ myservo.write(pos); -> servoboard.setPWM(Pin,0,PWMWert);
 
 Im void setup muss die PWMfrequenz des Servosteckboards angegeben werde. Diese wurde auf 50Hz gesetzt. Am Anfang von void loop werden erstmal alle Joystick Werte in PWM-Werte im Bewegungsradius der Servos umgewandelt. Anschließend wird mithilfe von ifelse-Schleifen überprüft, welcher Joystick den Wert ausgibt und ob es sich hierbei um ein herunterdrücken oder ein hochdrücken handelt. Der Joystick gibt einen Wert von 0 bis 1023 aus, was bedeutet, dass 512 der Normalzustand ist und alles über 512 eine Bewegung nach oben bedeutet und alles unter 512 eine Bewegung nach unten bedeutet. Da die Joysticks oftmals sehr empfindlich sind wurde ein Puffer eingebaut der dafür sorgt, dass die Servos bewegt werden, wenn der Joystick stärker bewegt wird. Damit sich die Servos immer nur bewegen, wenn ein Joystick gedrückt wird und er noch im erlaubten Bewegungsradius ist, wurde eine Variable für die Position jedes Servos und eine constrain Funktion in jede Schleife für einen Servo eingefügt. Ist ein Servo an seinem Maximum und es wird versucht ihn noch weiter zu drehen, wird zuerst die aktuelle Position + die Bewegungsänderung gerechnet allerdings direkt danach wieder von der constrain Funktion in die Grenzen des erlaubten Bewegungsraums gesetzt. Wird dieser Positionswert nun in einen setPWM-Befehl eingefügt, bewegt sich der Servo nicht, da sich sein Wert nicht verändert hat. Mit diesem Code kann nun ein von der Schule zur Verfügung gestellter Roboterarm mit Joysticks gesteuert werden. Um zu verhindern, dass die fixierten Servos sich im Roboterarm zu weitdrehen und sich so selbst zerstören, wurden die maximalen Werte für den Bewegungsradius für alle 4 Servos gemessen. 
 
+<details> 
+	<summary> Code</summary>	
+<img width="948" height="1001" alt="Profilseminar Code Teil 1" src="https://github.com/user-attachments/assets/b2a5de04-b048-463c-8a19-b1b944830724" />
+<img width="1352" height="1207" alt="Profilseminar Code Teil 2" src="https://github.com/user-attachments/assets/1a719762-50e5-415f-924e-a2e8eb1831bf" />
+<img width="1373" height="1140" alt="Profilseminar Code Teil 3" src="https://github.com/user-attachments/assets/8304b426-da43-4a8a-9d78-3e30bea11aca" />
+<img width="1016" height="496" alt="Profilseminar Code Teil 4" src="https://github.com/user-attachments/assets/964e31e9-4082-4042-844a-c7067981dfdf" />
+</details>
+
 Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber noch mehr Einschränkungen, damit der Roboterarm sich bei späteren eventuellen selbst gesteuerten Bewegungen nicht selbst zerstört. Fährt man den Roboterarm zum Beispiel voll aus, blockiert der Arm sich beim zurückfahren am Ende. Er kann dort nur weiter zurück, wenn er weit genug runtergefahren ist. Das Gleiche gilt umgekehrt für das nach vorne fahren mit ausgestrecktem Arm. Dort muss sich der eine Servo mit bewegen, damit sich der Arm bewegen kann. Hierfür wurden die Werte, ab denen diese Sonderfälle eintreten zu Teilen bereits gemessen. Die Logik ist bereits Teils in Code umgesetzt oder noch als Kommentar im Code geschrieben.
+
+
 
 
 
