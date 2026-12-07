@@ -40,7 +40,7 @@
 </ul>
 
 <hr>
-#Programm
+Programm
 Für die Umsetzung unser Idee 
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
