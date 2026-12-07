@@ -17,7 +17,7 @@
 <b>1. Grundlagen</b>	
 
 <ul>
-	<li> <a href="#Arduino"> Der Arduino - Grundlage des Physical Computing Projekts </a> </li>
+	<li> <a href="#Arduino"> Arduino & Servosteckboard PCA9685 </a> </li>
 	<li> <a href="#Programm"> Verwendetes Programm </a> </li>
 	<li> <a href="#Lernprozess"> Erlenen der benötigten Fähigkeiten </a> </li>
 </ul>
@@ -40,7 +40,9 @@
 </ul>
 
 <hr>
-<h4> <a id="Programm"> &#10122; &nbsp verwendetes Programm</a> </h4>
-Für die Umsetzung unser Idee 
+<h4> <a id="Arduino"> &#10122; &nbsp Arduino & Servosteckboard PCA9685</a> </h4>
+
+Für das Projekt haben wurde ein Arduino Uno verwendet. Dieser bot aufgrund seiner Variabilität und den bereits in der 9. Klasse erworbenen Kenntnissen im Informatikunterricht die beste Grundlage für einen schnellen Start in das Projekt. Dieser stößt allerdings beim Betreiben von Servos schnell and seine Grenzen, weshalb ein Servosteckboard PCA9685 angeschlossen werden musste, um alle Servos gleichzeitig zu betreiben, ohne eine Überlastung des Arduinos zu riskieren. Das Servosteckboard benötigt allerdings eine andere Programmierung, die über die Adafruit_PWMServoDriver Bibliothek definiert wird. Die Verbindung von Servosteckboard und Arduino wird über die Wire Bibliothek geregelt.
+
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
