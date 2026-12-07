@@ -76,6 +76,7 @@ Noch nicht vollendeter Code: Durch die Bauart des Roboterarms, braucht es aber n
 
 
 
+https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/blob/master/examples/servo/servo.ino
 
 
 Stundenblog: https://github.com/ThiloConrad/Profilseminar-Stundenblog-FieteThilo
